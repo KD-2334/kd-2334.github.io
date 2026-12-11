@@ -6,10 +6,10 @@
   --sans:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Hiragino Kaku Gothic ProN","Segoe UI",Roboto,"Noto Sans JP",sans-serif;
 }
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;background:#030814}
 body{
   font-family:var(--sans);color:var(--text);line-height:1.75;
-  background:radial-gradient(ellipse at 50% 0%,#102a55 0%,var(--bg2) 35%,var(--bg) 75%) fixed;
+  background:radial-gradient(ellipse at 50% 0%,#102a55 0%,var(--bg2) 35%,var(--bg) 75%) no-repeat;
   min-height:100vh;overflow-x:hidden;
 }
 /* starfield */
@@ -56,12 +56,12 @@ html[data-l="es"] [data-lang]:not([data-lang="es"]){display:none!important}
 }
 
 /* hero */
-.hero{text-align:center;padding:40px 0 30px}
-.hero .icon{width:148px;height:148px;border-radius:33px;box-shadow:0 0 40px rgba(79,216,255,.35),0 10px 30px rgba(0,0,0,.6)}
+.hero{text-align:center;padding:0 0 30px}
+.hero .icon{width:112px;height:112px;border-radius:25px;margin-top:0;box-shadow:0 0 40px rgba(79,216,255,.35),0 10px 30px rgba(0,0,0,.6)}
 .hero h1{font-family:var(--mono);font-size:clamp(2rem,6vw,3.2rem);letter-spacing:.12em;margin-top:22px;
   text-shadow:0 0 18px rgba(79,216,255,.6)}
 .hero .tag{font-family:var(--mono);color:var(--cyan);letter-spacing:.3em;font-size:.8rem}
-.hero p.lead{color:var(--muted);max-width:620px;margin:16px auto 0;font-size:1.05rem}
+.hero p.lead{color:var(--muted);max-width:720px;margin:16px auto 0;font-size:1.05rem}
 .cta{margin-top:26px;display:flex;flex-direction:column;align-items:center;gap:10px}
 .soon{
   display:inline-block;font-family:var(--mono);letter-spacing:.15em;padding:12px 28px;border-radius:12px;
@@ -106,3 +106,14 @@ h2.sec::before{content:"[ "}h2.sec::after{content:" ]"}
 
 footer{text-align:center;color:var(--muted);font-size:.8rem;padding:50px 20px 40px}
 footer a{margin:0 8px}
+
+/* Japanese line breaking: break only at phrase boundaries (<wbr>) */
+html[data-l="ja"] body{word-break:keep-all;overflow-wrap:anywhere;line-break:strict}
+p,li,figcaption{text-wrap:pretty}
+h1,h2,h3,.hero p.lead,.price{text-wrap:balance}
+.nb{display:inline-block}
+.devices{display:block;width:calc(100% + 40px);max-width:none;height:auto;margin:0 -20px;aspect-ratio:16/9;object-fit:cover;
+  -webkit-mask-image:radial-gradient(closest-side,#000 70%,transparent 100%);
+          mask-image:radial-gradient(closest-side,#000 70%,transparent 100%);
+  -webkit-mask-size:100% 100%;mask-size:100% 100%}
+@media(max-width:640px){.devices{aspect-ratio:1/1}}
