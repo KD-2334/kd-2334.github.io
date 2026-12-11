@@ -43,10 +43,9 @@ header.top{display:flex;justify-content:space-between;align-items:center;padding
 .langs button[aria-pressed="true"]{color:#001018;background:var(--cyan);border-color:var(--cyan)}
 
 /* language visibility */
-[data-lang]{display:none}
-html[data-l="ja"] [data-lang="ja"],
-html[data-l="en"] [data-lang="en"],
-html[data-l="es"] [data-lang="es"]{display:revert}
+html[data-l="ja"] [data-lang]:not([data-lang="ja"]),
+html[data-l="en"] [data-lang]:not([data-lang="en"]),
+html[data-l="es"] [data-lang]:not([data-lang="es"]){display:none!important}
 
 /* glass card */
 .glass{
