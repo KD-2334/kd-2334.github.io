@@ -113,8 +113,8 @@ p,li,figcaption{text-wrap:pretty}
 h1,h2,h3,.hero p.lead,.price{text-wrap:balance}
 .nb{display:inline-block}
 .devices{display:block;width:calc(100% + 40px);max-width:none;height:auto;margin:0 -20px;aspect-ratio:16/9;object-fit:cover;
-  -webkit-mask-image:radial-gradient(closest-side,#000 70%,transparent 100%);
-          mask-image:radial-gradient(closest-side,#000 70%,transparent 100%);
+  -webkit-mask-image:radial-gradient(closest-side,#000 82%,transparent 100%);
+          mask-image:radial-gradient(closest-side,#000 82%,transparent 100%);
   -webkit-mask-size:100% 100%;mask-size:100% 100%}
 @media(max-width:640px){.devices{aspect-ratio:1/1}}
 .devices2{display:block;width:100%;height:auto;border-radius:18px;margin:8px 0 16px;border:1px solid var(--line)}
